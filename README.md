@@ -242,5 +242,3 @@ MIT License - voir le fichier [LICENSE](./LICENSE) pour plus de détails.
 ---
 
 **Développé avec ❤️ par Dieudonne Soro**
-
-**Optimisé par Kiro AI Assistant** 🤖
