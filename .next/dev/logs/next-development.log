@@ -1,0 +1,5 @@
+{"timestamp":"00:00:02.770","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:04.624","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:10.349","source":"Browser","level":"WARN","message":"Image with src \"/Ecommerce1.png\" has \"fill\" but is missing \"sizes\" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes"}
+{"timestamp":"00:00:10.371","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"/Ecommerce1.png\\\" has \\\"fill\\\" but is missing \\\"sizes\\\" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes\\u001b[39m\""}
+{"timestamp":"00:00:10.372","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"/Ecommerce1.png\" has \"fill\" but is missing \"sizes\" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes\u001b[39m"}
